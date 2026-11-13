@@ -14,9 +14,9 @@ When it snows, snow piles up on top of your windows, and falls off when you move
 ![Swift](https://img.shields.io/badge/Swift-5.10%2B-orange)
 [![MIT License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
-[**Download**](https://github.com/yangyang1508/weatherglass/releases/latest) · [How it works](#how-it-works) · [Privacy](#privacy) · [FAQ](#faq)
+[**Download**](https://github.com/yangyang1508/weatherglass/releases/latest) · [Weatherglass Pro](#weatherglass-pro) · [How it works](#how-it-works) · [Privacy](#privacy) · [FAQ](#faq)
 
-<img src="docs/media/snow.gif" width="900" alt="Snow falls across a desktop and settles on top of three windows. One window moves and its snow falls off. Another window hides, and its snow drops in clumps.">
+<img src="docs/media/snow.gif" width="900" alt="Snow falls across a Mac desktop at dusk and settles on the top edge of two browser windows. One window is dragged aside and the snow on it falls off.">
 
 </div>
 
@@ -36,7 +36,19 @@ Weatherglass is a tiny menu bar app. It reads the real weather for your town eve
 
 The menu bar shows an icon and the temperature. **Preview** lets you try any weather at any time.
 
-<img src="docs/media/storm.gif" width="800" alt="Rain falls across a desktop. Water beads sit on the glass, and lightning flashes twice.">
+<img src="docs/media/storm.gif" width="900" alt="Rain falls across a Mac desktop. Water beads sit on the glass of the windows, and lightning flashes twice.">
+
+## Weatherglass Pro
+
+Want to choose what falls? **[Weatherglass Pro](https://yangopen.com/apps/weatherglass-pro/)** is the paid version, built on this one.
+
+- **14 kinds, 39 styles:** rain, drizzle, snow, hail, leaves, petals, feathers, dandelion seeds, bubbles, confetti, hearts, stars, lights and embers.
+- **A control panel:** a 360° wind dial, amount, size, speed, sway, opacity and colour.
+- **Depth:** in front of your windows, behind the active one, behind all of them, or on the wallpaper.
+- **More physics at window edges:** rain splashes, hail bounces and rolls off, leaves and petals land, bubbles pop.
+- **Signed and notarized by Apple**, so there is no "Open Anyway" step.
+
+US$7 once (149.000đ in Vietnam) for 2 Macs, with a free 7-day trial. This version stays free and open source.
 
 ## Install
 
@@ -157,7 +169,7 @@ I have not tested it there yet. It is built with public APIs only, but window co
 It hides when an app is full screen. You can also pause it from the menu.
 
 **Is it on the Mac App Store?**
-No. It is free and open source. Get it from [Releases](https://github.com/yangyang1508/weatherglass/releases/latest) or build it yourself.
+No. It is free and open source. Get it from [Releases](https://github.com/yangyang1508/weatherglass/releases/latest) or build it yourself. The paid [Weatherglass Pro](https://yangopen.com/apps/weatherglass-pro/) is sold on yangopen.com.
 
 ## Contributing
 
